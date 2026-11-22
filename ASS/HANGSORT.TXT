@@ -1,0 +1,6 @@
+
+Danh sach sau khi sap xep tang dan theo thanh tien:
+       mah      tenh        dg        sl       nam
+H005    laptop     10000        20      2020
+H001   maytinh    103040       100      2022
+H002  iphone12   4443333       200      2018
