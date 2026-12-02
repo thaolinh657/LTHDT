@@ -56,6 +56,7 @@ int main() {
 	ofstream f("HANGNHAP.DAT" , ios::out);
 	
 	f <<setw(10) << "mah" << setw(10) << "tenh" << setw(10) << "dg" << setw(10) <<"sl" <<  setw(10) <<"nam" <<endl;
+	
 	cout <<"==============thong tin cac mat hang =============" <<endl;
 	cout <<setw(10) << "mah" << setw(10) << "tenh" << setw(10) << "dg" << setw(10) <<"sl" <<  setw(10) <<"nam" <<endl; 
 	
