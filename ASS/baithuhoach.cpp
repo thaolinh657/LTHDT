@@ -53,30 +53,32 @@ int main() {
     for(int i = 0 ; i < n ; i ++){
     	cin >> x[i];
 	}
+	
+	
 	ofstream f("HANGNHAP.DAT" , ios::out);
-	
 	f <<setw(10) << "mah" << setw(10) << "tenh" << setw(10) << "dg" << setw(10) <<"sl" <<  setw(10) <<"nam" <<endl;
-	
 	cout <<"==============thong tin cac mat hang =============" <<endl;
 	cout <<setw(10) << "mah" << setw(10) << "tenh" << setw(10) << "dg" << setw(10) <<"sl" <<  setw(10) <<"nam" <<endl; 
-	
 	for(int i = 0 ; i < n ; i ++){
     	cout << x[i];
     	f << x[i];
 	}
 	cout <<"=====================================================" <<endl;
 	f.close();
+	
+	
+	
 	// sap xep theo chieu tang dan cua thanh tien
 	ofstream j("HANGSORT.TXT" , ios::out);
 	for(int i = 0; i < n - 1; i++){
-    for(int j = i + 1; j < n; j++){
-        if((long long)x[i].dg * x[i].sl > (long long)x[j].dg * x[j].sl){
-            HANG tg = x[i];
-            x[i] = x[j];
-            x[j] = tg;
-        }
-    }
-}
+    	for(int j = i + 1; j < n; j++){
+       		if((long long)x[i].dg * x[i].sl > (long long)x[j].dg * x[j].sl){
+            	HANG tg = x[i];
+            	x[i] = x[j];
+            	x[j] = tg;
+        	}
+    	}
+	}
 	cout << "\nDanh sach sau khi sap xep tang dan theo thanh tien:\n";
 	cout << setw(10) << "mah" << setw(10) << "tenh" << setw(10) << "dg" << setw(10) << "sl" << setw(10) << "nam" << endl;
 	j << "\nDanh sach sau khi sap xep tang dan theo thanh tien:\n";
@@ -86,7 +88,9 @@ int main() {
 		j << x[i];
 	}
 	j.close();
-//kiem tra xem co san pham co iphon12 k
+	
+	
+	//kiem tra xem co san pham co iphon12 k
 	int dem = 0 ;
 	for(int i = 0 ; i < n ; i++){
 		if (stricmp(x[i].tenh, "iphone12") == 0){
@@ -98,7 +102,9 @@ int main() {
 		}else{
 			cout << "\nk Co mat hang la iphone 12" << endl;
 		}
-		// Xoa mat hang co ma H005
+	
+	
+	// Xoa mat hang co ma H005
 	for (int i = 0; i < n; i++) {
 		if (strcmp(x[i].mah, "H005") == 0) {
 			for (int j = i; j < n - 1; j++) {
